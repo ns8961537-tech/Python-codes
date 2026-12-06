@@ -1,0 +1,14 @@
+import numpy as np
+n = int(input())
+arr = np.array(list(map(int, input().split())), dtype=int)
+
+if not (2 <= n <= 100) or arr.size != n:
+    raise ValueError("Require 2 <= n <= 100 and exactly n integers.")
+
+print("Maximum:", arr.max())
+print("Minimum:", arr.min())
+print("Mean:", arr.mean())
+print("Elements at odd indices:", arr[1::2])
+added = arr + 5
+print("Array after adding 5:", added)
+print(f"Mean (2 decimals): {arr.mean():.2f}")
